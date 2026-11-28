@@ -814,4 +814,25 @@ export const QURAN_VERSES: QuranVerse[] = [
     ],
     meal: 'Hükümranlık elinde olan Allah yücedir. O’nun her şeye gücü yeter.',
   },
+  {
+    id: 'rahman-64',
+    surahNumber: 55,
+    surahName: 'Rahmân',
+    ayahNumber: 64,
+    category: 'secme',
+    arabic: 'مُدْهَآمَّتَانِ',
+    words: [
+      {
+        text: 'Mudhâmmetân',
+        alts: [
+          'Mudhammetân',
+          'Mudhâmmetîn',
+          'Mudhâmmeten',
+          'Mudhâmetân',
+          'Medhâmmetân',
+        ],
+      },
+    ],
+    meal: 'İkisi de yemyeşildir (renkleri koyu yeşildir).',
+  },
 ];
