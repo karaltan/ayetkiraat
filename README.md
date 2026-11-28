@@ -2,6 +2,14 @@
 
 Kur'an-ı Kerim'deki 114 sure ve 6.236 ayetin tamamıyla etkileşimli kıraat ve okunuş alıştırması yapabileceğiniz web ve Android uygulaması.
 
+## GitHub Pages (HTTPS) Üzerinden Yayına Alma
+
+Projede **GitHub Pages** iş akışı (`.github/workflows/deploy-github-pages.yml`) hazırdır:
+
+1. Değişiklikleri GitHub deponuza (`main` veya `master` dalına) gönderin.
+2. GitHub deponuzda **Settings → Pages → Build and deployment → Source** seçeneğini **GitHub Actions** olarak seçin.
+3. **Actions → Deploy to GitHub Pages** iş akışı tamamlandığında uygulamanız `https://<kullanici-adi>.github.io/<depo-adi>/` adresinde HTTPS ile yayına girer.
+
 ## GitHub Üzerinden Otomatik Android APK Oluşturma
 
 Projede **Capacitor** ve **GitHub Actions** (`.github/workflows/build-android-apk.yml`) hazır olarak yapılandırılmıştır.
