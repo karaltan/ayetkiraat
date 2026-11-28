@@ -1,0 +1,6 @@
+{
+  "name": "Ayet Kıraat",
+  "description": "Rastgele Kur'an ayetlerinin doğru okunuşunu 4 şık arasından bularak kıraat ve hareke pratiği yapabileceğiniz etkileşimli uygulama.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
