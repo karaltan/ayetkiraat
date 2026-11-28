@@ -25,7 +25,6 @@ jobs:
         uses: actions/setup-node@v4
         with:
           node-version: '22'
-          cache: 'npm'
 
       - name: Java 21 (JDK) kur
         uses: actions/setup-java@v4
@@ -70,7 +69,6 @@ jobs:
 
       - name: İmzalı Release APK derle (Keystore tanımlıysa)
         id: release_apk
-        if: ${{ secrets.ANDROID_KEYSTORE_BASE64 != '' }}
         working-directory: android
         env:
           KEYSTORE_BASE64: ${{ secrets.ANDROID_KEYSTORE_BASE64 }}
@@ -78,6 +76,10 @@ jobs:
           KEY_ALIAS: ${{ secrets.ANDROID_KEY_ALIAS }}
           KEY_PASSWORD: ${{ secrets.ANDROID_KEY_PASSWORD }}
         run: |
+          if [ -z "$KEYSTORE_BASE64" ]; then
+            echo "Keystore secret tanımlı değil, imzalı Release APK adımı atlanıyor."
+            exit 0
+          fi
           echo "$KEYSTORE_BASE64" | base64 --decode > app/release-keystore.jks
           ./gradlew assembleRelease \
             -Pandroid.injected.signing.store.file="$(pwd)/app/release-keystore.jks" \
